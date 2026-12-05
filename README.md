@@ -3,8 +3,7 @@
 The personal site for **Nick Palmer** — fractional CTO and principal engineer
 for hire. Live at <https://nick.codes>.
 
-Rebuilt in 2026 from a Jekyll blog into a Vite + React + Tailwind site, matching
-the stack used on [mreneedesigns](https://github.com/nick-codes/mreneedesigns).
+Rebuilt in 2026 from a Jekyll blog into a Vite + React + Tailwind site.
 
 ## Stack
 
