@@ -94,6 +94,6 @@ while working fine during client-side navigation.
 
 ## Deployment gotcha
 
-`npm run deploy` publishes to the **`gh-pages`** branch. The repo historically
+A `v*` tag publishes to the **`gh-pages`** branch (`docs/releasing.md`). The repo historically
 served Jekyll from the default branch, so GitHub Pages must be pointed at
 `gh-pages` in *Settings → Pages* or the old site keeps serving.
