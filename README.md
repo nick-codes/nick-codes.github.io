@@ -13,7 +13,7 @@ Rebuilt in 2026 from a Jekyll blog into a Vite + React + Tailwind site.
 | UI | React 19 |
 | Routing | React Router 7 |
 | Styling | Tailwind CSS 4 (CSS-first config — see below) |
-| Deploy | `gh-pages` → GitHub Pages |
+| Deploy | `v*` tag → GitHub Actions → `gh-pages` → GitHub Pages |
 
 ## Commands
 
@@ -24,7 +24,7 @@ npm run dev       # dev server on http://localhost:5173
 npm run build     # -> dist/  (runs content + post-build steps)
 npm run preview   # serve the built dist/
 npm run lint
-npm run deploy    # build, then publish dist/ to the gh-pages branch
+npm run deploy    # publish by hand; releases use a tag, see docs/releasing.md
 ```
 
 ## Where the content lives
@@ -128,13 +128,11 @@ The feed, sitemap and archive index all pick it up automatically.
 
 ## Deployment
 
-`npm run deploy` builds and pushes `dist/` to the **`gh-pages`** branch.
+Pushing a tag such as `v1.0.0` publishes the site. See [docs/releasing.md](docs/releasing.md) for setup,
+releases and rollback. Until that setup is done, `npm run deploy` publishes by hand.
 
-> **One-time setup required.** This repo previously served Jekyll from the
-> default branch. Before the first deploy, set
-> *Settings → Pages → Build and deployment → Source* to **Deploy from a branch**,
-> branch **`gh-pages`**, folder **`/ (root)`**. Until that is changed, the old
-> Jekyll site will keep being served.
+GitHub Pages must serve the **`gh-pages`** branch, folder **`/ (root)`** (*Settings → Pages*). The default
+branch holds the source, not the site.
 
 ## Preserved from the old site
 
